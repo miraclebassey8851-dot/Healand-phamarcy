@@ -1,0 +1,1444 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(40, 179, 132);
+    background-size: cover;
+    background-position: center
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1rem;
+    align-items: center;
+}
+header{
+    position: absolute;
+    width: 100%;
+}
+header > nav > div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: white;
+}
+header > nav > div > img{
+    height: 70px;
+    width: 80px;
+}
+header > nav >ul {
+    display: flex;
+    align-items: center;
+    width: 40%;
+    justify-content: center;
+    justify-content: space-evenly;
+    background-color: rgba(255, 255, 255, 0.199);
+    height: 50px;
+    border-radius: 25px;
+    list-style: none;
+}
+header > nav > ul > li{
+    border-radius: 30px;
+    
+}
+
+header > nav > ul > li > a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+ 
+}
+
+header > nav > ul > li:hover{
+    background: linear-gradient(to right, rgba(3, 78, 47, 0.897),rgb(27, 235, 148));
+    transition: 0.8s;
+    
+    
+}
+
+header > nav > ul > li > a:hover{
+    color: rgb(255, 253, 253);
+    transition: 1s;
+}
+.header > nav > form{
+    display: flex;
+}
+header > nav > form > button{
+    height: 50px;
+    width: 130px;
+    border: 2px solid rgba(255, 255, 255, 0.781);
+    border-radius: 15px;
+    outline: none;
+    background: linear-gradient(to right, rgba(3, 78, 47, 0.897),rgb(27, 235, 148));
+    color: white;
+    cursor: pointer;
+}
+
+header > nav > form > button:hover{
+    box-shadow: 1px 0px 10px 0px #a6fad7;
+    transition: 0.8s;
+}
+
+.topnav{
+    overflow: hidden;
+    position: relative;
+    background: #333;
+    display: none;
+}
+.topnav #mylinks{
+    display: none;
+}
+
+.topnav a{
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    display: block;
+}
+.topnav .icon{
+    background-color: black;
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.topnav a:hover{
+    background-color: #ddd;
+    color: black;
+}
+.active{
+    background-color: rgb(40, 179, 132);
+  
+}
+.active div{
+    position: relative;
+    bottom: 13px;
+    right: 10px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+}
+
+
+
+
+
+
+
+.sect{
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    
+}
+.sect > div{
+    width: calc(100%/2);
+    height: 555px;
+}
+.image{
+    align-items: end;
+    display: flex;
+}
+.image > img{
+    height: 550px;
+}
+
+.welcome > h1{
+    font-size: 60px;
+    color: white;
+}
+.welcome > p{
+    font-size: 30px;
+    color: white;
+}
+.welcome > form{
+    display:  flex;
+    padding-top: 15px;
+    gap: 70px;
+}
+.welcome > form > .b1{
+    height: 50px;
+    width: 200px;
+    border-radius: 10px;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.781);
+    border-radius: 15px;
+    outline: none;
+    background: linear-gradient(to right, rgba(3, 78, 47, 0.897),rgb(2, 173, 102));
+    color: white;
+    cursor: pointer;
+}
+.welcome > form > .b2 {
+    background-color: transparent;
+    height: 50px;
+    width: 200px;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, 0.781);
+    background: linear-gradient(to right, rgba(3, 78, 47, 0.897),rgb(2, 173, 102));
+    cursor: pointer;
+    color: white;
+    border-radius: 10px;
+}
+.welcome > form > button:hover{
+    box-shadow: 1px 0px 10px 0px #a6fad7;
+    transition: 0.8s;
+}
+.welcome{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    animation: slideup 1s linear;
+    padding: 20px;
+}
+@keyframes slideup{
+    0%{
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+} 
+.sect1{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgb(0,0,0,0.5), rgb(0, 0, 0, 0.6)), url(./Asstes/Assets/istockphoto-2201901829-640x640.avif);
+    background-position: center;
+    background-size: cover;
+}
+
+.videotext{
+    max-width: 762px;
+    max-height:650px ;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 60px;
+    overflow: scroll;
+    scrollbar-width: none;
+    animation-timeline: view();
+    animation-range: entry 20% cover 50%;
+}
+
+.videotext > h1{
+    color: #ffffff;
+    font-size: 4rem;
+    animation: fadeup2 5s linear infinite;
+
+}
+@keyframes fadeup2{
+    0%{
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    30%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+    70%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(-170px);
+        opacity: 1;
+    }
+}
+.videotext > p{
+    color: #f7f0f0;
+    font-family: monospace;
+    font-size: 1.7rem;
+}
+.videotext > form > button{
+    height: 50px;
+    border-radius: 10px;
+    width: 80%;
+    border: 2px solid white;
+    background-color: rgba(255, 255, 255, 0.199);
+    color: white;
+    cursor: pointer;
+}
+.videotext > form > button:hover{
+    background-color: #f7f0f0bd;
+    transition: 0.8s;
+}
+
+
+.container2{
+    width: 100%;
+    height: 100vh;
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: none;
+}
+.card{
+    display: flex;
+    width: 380px;
+    border: 3px solid rgb(255, 255, 255) ;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+.card > form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+}
+.card > form > .btn1{
+    height: 50px;
+    width: 90%;
+    background-color: red;
+    color: white;
+    font-family: monospace;
+    font-size: 17px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.card > form > .btn1 >li{
+    font-size: 25px;
+}
+.card > form > .btn2{
+    height: 50px;
+    width: 90%;
+    background-color: rgb(47, 0, 255);
+    color: white;
+    font-family: monospace;
+    font-size: 17px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.card > form > .btn2 >li{
+    font-size: 25px;
+}
+.card > form > .btn3{
+    height: 50px;
+    width: 90%;
+    background-color: rgb(5, 0, 0);
+    color: white;
+    font-family: monospace;
+    font-size: 17px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.card > form > .btn3 >li{
+    font-size: 30px;
+}
+.card > form > .signbtn{
+    width: 90%;
+    height: 50px;
+    color: white;
+    background: linear-gradient(100deg, green,rgb(80, 233, 9));
+    border-radius: 10px;
+    border: none;
+}
+.card > form > input{
+    width: 90%;
+    height: 50px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid gray;
+    background-color: #ffffffd2;
+    padding: 10px;
+
+}
+
+.lines{
+    display: flex;
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+.lines > hr{
+    width: 90%;
+}
+
+
+
+
+
+
+
+
+.sect2{
+    width: 100%;
+    background-color: #f0fdf4;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.search-bar{
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 400px;
+    border-radius: 8px;
+    padding: 8px 12px;
+    transition: 0.2s ease;
+    border: 1px solid transparent;
+    background-color: rgb(240, 237, 237);
+}
+.search-bar:focus-within{
+    border-color: #23ec09;
+}
+.search-bar input{
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: black;
+    font-size: 14px;
+}
+.search-bar button{
+    border: none;
+    background: none;
+    color: #1fb40b;
+    cursor: pointer;
+}
+.navbar ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.navbar ul li{
+    padding: 10px;
+}
+/* .navbar ul li:hover{
+    background-color: #23ec09;
+    
+} */
+.navbar ul li a{
+    color: black;
+    text-decoration: none;
+}
+.navbar ul .cart form button{
+    border: none;
+    color: #1fb40b;
+    cursor: pointer;
+    background: transparent;
+    
+}
+.navbar ul li button{
+    cursor: pointer;
+    color: black;
+    border: none;
+    background: transparent;
+}
+
+
+
+
+
+.formats{
+    display: flex;
+    height: auto;
+    width: 100%;
+    gap: 10px;
+    padding: 10px;
+    animation: fadeup 1s linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+@keyframes fadeup {
+    from{
+        opacity: 0;
+        transform: translateY(40px) scale(0.5);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    
+}
+.formats .content{
+    width: calc(100%/2);
+    display: flex;
+    gap: 10px;
+}
+.content div{
+    width: calc(100%/2);
+    height: auto;
+    background-color: lightcyan;
+    border: 1px solid gray;
+}
+.content .product {
+    height: auto; 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.product img{
+    height: 220px;
+}
+.product span{
+    display: flex;
+    color: rgb(255, 225, 57);
+}
+.product div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+.product div button{
+    height: 35px;
+    width: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: #1fb40b;
+    color: white;
+    cursor: pointer;
+}
+.product div button:hover{
+    background-color: #23ec09;
+}
+
+
+.specials{
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+    overflow: hidden;
+    
+}
+.specials > div{
+    width: calc(100%/2);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.specials > .two > div{
+    height: calc(600px/2);
+    border-radius: 15px;
+}
+.one{
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #1fb40b;
+}
+.one img{
+    height: 400px;
+    border-radius: 10px;
+}
+.credit{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 30px;
+    color: white;
+    background-color: #1fb40b;
+    border-radius: 20px;
+    
+}
+.items{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.p{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #1fb40b;
+    padding: 10px;
+    border-radius: 15px;
+}
+.p button{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    color: white;
+    background-color: #1fb40b;
+    border: none;
+}
+.p button:hover{
+    cursor: pointer;
+    background-color: #23ec09;
+}
+.what h1{
+    padding-left: 15px;
+    font-family: monospace;
+}
+.img1{
+    background: url(./Asstes/Assets/garlic-oil-treatment.jpg);
+    background-position: center;
+    background-size: cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+    padding: 10px;
+    gap: 20px;
+}
+.img1 .p1{
+    width: 50%;
+    height: 50px;
+    border: solid 1px #1fb40b;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.541);    
+}
+.img1 button{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: #1fb40b;
+    border: none;
+    color: white;
+}
+.img1 button:hover{
+    background-color: #25e70b;
+    cursor: pointer;
+}
+.three{
+    background: url(./Asstes/Assets/top-view-tensiometer-checking-blood-pressure.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    gap: 20px;
+    padding: 10px;
+}
+.three .p1{
+    width: 100%;
+    height: 50px;
+    border: solid 1px #1fb40b;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 15px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.541);    
+}
+.three button:hover{
+    background-color: #25e70b;
+    cursor: pointer;
+}
+.three button{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: #1fb40b;
+    border: none;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.features{
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+
+}
+.features > div{
+    width: calc(100%/4);
+    background-color: #1fb40b42;
+    border-radius: 15px;
+    padding: 10px;
+    border: 2px solid rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    
+}
+.features p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.cards > div{
+    background-color: white;
+    border: 1px solid #1fb40b;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards > div > i{
+    color: #1fb40b;
+    font-size: 25px;
+
+}
+
+
+
+
+
+
+
+
+
+.comments{
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+}
+.comments div{
+    width: calc(100%/4);
+    background-color: rgb(200, 218, 224);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.comments p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.comments span{
+    color: gold;
+}
+.comments div img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.comments .user{
+    font-size: 40px;
+    background-color: white;
+    color: gray;
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    height: auto;
+    width: 100%;
+}
+.box{
+    background-color: white;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+}
+.nameform{
+    display: flex;
+    gap: 10px;
+
+}
+.nameform form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.nameform form input{
+    height: 40px;
+    width: 100%;
+    border: 1px solid gray;
+    outline: none;
+    padding: 10px;
+
+}
+.emailform{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.emailform input{
+    height: 40px;
+    width: 100%;
+    padding: 10px;
+    outline: none;
+    border: 1px solid gray;
+}
+
+.numberform{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.numberform input{
+    height: 40px;
+    width: 100%;
+    padding: 10px;
+    outline: none;
+    border: 1px solid gray;
+}
+
+
+
+.queryform{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.queryform div{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.queryform div label{
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid gray;
+    display: flex;
+    gap: 1em;
+}
+.queryform div label:hover{
+     cursor: pointer;
+}
+
+.queryform div label:has(input:checked){
+    background-color: rgba(7, 241, 7, 0.274);
+}
+.messageform{
+    width: 100%;
+}
+.messageform input{
+    width: 100%;
+    height: 200px;
+    outline: none;
+    padding: 10px;
+    border: 1px solid gray;
+}
+.box button{
+    height: 50px;
+    width: 100%;
+    color: white;
+    background-color: #3ba869;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+}
+.box button:hover{
+    cursor: pointer;
+    background-color: #47c57c;
+}
+
+
+
+
+
+
+
+
+
+
+.contact-section{
+    display: flex;
+    width: 100%;
+    gap: 20px;
+}
+.contact-section >div{
+    width: calc(100%/2);
+    
+}
+.div-two{
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.div-two .doc{
+    height: 400px;
+    background: linear-gradient(rgba(0, 0, 0,0.4)), url(./Asstes/Assets/360_F_442155568_Ytj6FTEfdimxJKc9JqyiWgEcPTQ9TofJ.jpg);
+    background-size: cover;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+
+}
+
+.doc h1{
+    color: white;
+    width: 80%;
+    font-size: 40px;
+}
+.div-two .email{
+    display: flex;
+    align-items: center;
+    height: 70px;
+    gap: 1em;
+    padding: 10px;
+    background-color: #1fb40b42;
+    border-radius: 10px;
+}
+.email > div{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.div-two .email span {
+    border-radius: 50%;
+    background-color: white;
+    border: solid green 1px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    padding: 13px;
+    color: green;
+    
+}
+
+footer{
+    background-color: rgb(1, 22, 14);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+
+}
+footer hr{
+    border: 1px solid rgb(58, 56, 56);
+}
+.footer-guy{
+    display: flex;
+}
+.footer-guy div{
+    width: calc(100%/2);
+    display: flex;
+}
+.footer-guy .foot-one{
+    display: flex;
+    align-items: center;
+}
+.footer-guy .foot-one img{
+    height: 50px;
+}
+.footer-guy .foot-two{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.banks{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.final{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+  .sect {
+    height: auto;
+  }
+
+  .sect > div {
+    width: 100%;
+    height: auto;
+  }
+
+  .welcome {
+    text-align: center;
+    align-items: center;
+
+  }
+
+  .welcome > h1 {
+    font-size: 42px;
+  }
+
+  .welcome > p {
+    font-size: 20px;
+  }
+
+  .welcome > form {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .image {
+    justify-content: center;
+    background-color: rgb(40, 179, 132);
+  }
+
+  .image > img {
+    width: 90%;
+    height: auto;
+    max-width: 450px;
+  }
+
+  .videotext {
+    max-width: 100%;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .videotext > h1 {
+    font-size: 2.5rem;
+  }
+
+  .videotext > p {
+    font-size: 18px;
+  }
+}
+
+
+
+
+
+
+@media (max-width: 992px) {
+  .sect {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding-top: 150px;
+  }
+
+  .sect > div {
+    width: 100%;
+    height: auto;
+  }
+
+  .welcome {
+    text-align: center;
+    align-items: center;
+
+  }
+
+  .welcome > h1 {
+    font-size: 42px;
+  }
+
+  .welcome > p {
+    font-size: 20px;
+  }
+
+  .welcome > form {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .image {
+    justify-content: center;
+    background-color: rgb(40, 179, 132);
+  }
+
+  .image > img {
+    width: 90%;
+    height: auto;
+    max-width: 450px;
+  }
+
+  .videotext {
+    max-width: 100%;
+    gap: 25px;
+    text-align: center;
+  }
+
+  .videotext > h1 {
+    font-size: 2.5rem;
+  }
+
+  .videotext > p {
+    font-size: 18px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* 
+@media (max-width: 1440px) {
+
+  .sect > div {
+    width: 100%;
+  }
+
+  .welcome {
+    display: flex;
+    text-align: center; 
+    align-items: center;
+    justify-content: center;
+
+  } 
+  .welcome > p {
+    font-size: 20px;
+  }
+
+  .welcome > form {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .image {
+    justify-content: center;
+    background-color: rgb(40, 179, 132);
+  }
+
+  .image > img {
+    width: 90%;
+    height: auto;
+    max-width: 450px;
+  }
+
+
+} 
+ */
+
+
+
+
+@media (max-width: 600px) {
+
+  .welcome > h1 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .welcome > p {
+    font-size: 16px;
+  }
+
+  .welcome > form > button {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  header > nav > ul {
+    flex-direction: column;
+    border-radius: 15px;
+  }
+
+  .videotext > h1 {
+    font-size: 2rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 550px) {
+    header{
+        display: none;
+    }
+    .topnav{
+        display: block;
+    }
+
+    
+    .features{
+        display: flex;
+        flex-direction: column;
+    }
+    .features > .cards{
+        width: 100%;
+
+    }
+    .comments{
+        display: flex;
+        flex-direction: column;
+    }
+    .comments > div{
+        width: 100%;
+    }
+    .contact-section{
+        display: flex;
+        flex-direction: column;
+    }
+    .contact-section > div{
+        width: 100%;
+    }
+    .box .nameform{
+        display: flex;
+        flex-direction: column;
+    }
+    .box .queryform div{
+        display: flex;
+        flex-direction: column;
+    }
+    .div-two .doc{
+        background-position: center;
+        background-size: cover;
+    }
+    .specials{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+    .specials .one{
+        width: 250px;
+        height: 400px;
+    }
+    .specials .p{
+        height: 50px;
+    }
+    .p button{
+        height: 40px;
+        width: 40px;
+    }
+    .specials div{
+        width: calc(100%/1);
+    }
+    .specials .credit{
+        width: 100px;
+    }
+
+
+}
+
+
+@media (width: 320px) {
+.formats{
+        flex-direction: column;
+
+}
+ .formats .content{
+    width: 100%;
+}
+.footer-guy{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.foot-two{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.banks span{
+    font-size: 10px;
+}
+.specials{
+    height: none;
+}
+.product img{
+    height: auto;
+}
+    
+}
+
+
+
+
+@media (width: 375px){
+    .formats{
+        display: flex;
+        flex-direction: column;
+    }
+    .formats .content{
+        width: auto;
+       
+    }
+    .footer-guy{
+        display: flex;
+        flex-direction: column;
+    }
+    .banks span{
+        font-size: 10px;
+    }
+}
+
+
+@media (width: 425px) {
+    .formats{
+        display: flex;
+        flex-direction: column;
+    }
+    .formats .content{
+        width: auto;
+       
+    }
+      .banks span{
+        font-size: 10px;
+    }
+    
+    
+}
+@media (width: 412px) {
+    .formats{
+        display: flex;
+        flex-direction: column;
+    }
+    .formats .content{
+        width: auto;
+       
+    }
+      .banks span{
+        font-size: 10px;
+    }
+    
+    
+}
+@media (width: 360px) {
+    .formats{
+        display: flex;
+        flex-direction: column;
+    }
+    .formats .content{
+        width: auto;
+       
+    }
+      .banks span{
+        font-size: 10px;
+    }
+    
+    
+}
+@media (width: 390px) {
+    .formats{
+        display: flex;
+        flex-direction: column;
+    }
+    .formats .content{
+        width: auto;
+       
+    }
+      .banks span{
+        font-size: 10px;
+    }
+    
+    
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 760px) {
+    .sect2{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .specials {
+        height: auto;
+    }
+    .one img{
+        height: auto;
+    }
+    .contact-section{
+        display: flex;
+        flex-direction: column;
+    }
+    .contact-section div{
+        width: 100%;
+    }
+    .search-bar{
+        max-width: 100%;
+        order: 3;
+        width: 100%;
+    }
+    .navbar{
+        flex-wrap: wrap;
+    }
+
+
+    
+}
